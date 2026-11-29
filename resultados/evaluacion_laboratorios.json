@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "envio_id": 126,
+  "equipo": "Daniel Varela",
+  "metrica": {
+    "historias_evaluadas": 300,
+    "precision_revisar": 1,
+    "recall_revisar": 0.8667,
+    "f1_revisar": 0.9286,
+    "matriz_confusion": {
+      "verdaderos_positivos": 26,
+      "falsos_positivos": 0,
+      "falsos_negativos": 4,
+      "verdaderos_negativos": 270
+    },
+    "acierto_causa": 0.8667,
+    "glosas_evaluadas": 30,
+    "tasa_revision_humana": 0.0867,
+    "tokens_entrada": 172103,
+    "tokens_salida": 15897,
+    "tokens_totales": 188000,
+    "modelos": [
+      "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+      "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual"
+    ]
+  },
+  "codigo_verificacion": "CLX-126-6B92-925F",
+  "envios_hoy": 1,
+  "limite_diario": 20,
+  "recibido_en": "2026-11-29T02:07:45.781692+00:00",
+  "nota": "La API no revela qué historias fallaron; revisa tus métricas y vuelve a intentar."
+}

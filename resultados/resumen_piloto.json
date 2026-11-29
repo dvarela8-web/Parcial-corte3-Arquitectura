@@ -1,0 +1,453 @@
+{
+  "modelo": "qwen2.5:1.5b-instruct-q4_K_M",
+  "procesadas": 300,
+  "ocr": 60,
+  "tokens_entrada": 172103,
+  "tokens_salida": 15897,
+  "segundos_inferencia_suma": 691.9420000000391,
+  "segundos_inferencia_mediana": 1.7660000000614673,
+  "revisar": 26,
+  "bajo": 274,
+  "reglas_incompletas": [],
+  "discrepancias_modelo_reglas": [
+    {
+      "id": 9,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.95,
+        "evidencia": "cita breve"
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "soporte",
+          "cita": "Se indica electrocardiograma; al cierre de la historia no se anexa resultado ni autorización."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.95,
+        "evidencia": "Consulta de urgencias facturada por $208,600 COP, que coincide con la tarifa vigente de $185,000 COP por procedimiento."
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "tarifa",
+          "facturado": 208600,
+          "contrato": 185000
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "tarifa",
+          "facturado": 261700,
+          "contrato": 207200
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "tarifa",
+          "facturado": 209200,
+          "contrato": 259200
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "soporte",
+          "cita": "Para electrocardiograma no se encuentra soporte documental en la historia, aunque el cargo fue incluido."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "soporte",
+          "cita": "Queda constancia de ecografía abdominal en la facturación; el expediente no registra la nota respectiva."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "CIE10",
+          "facturado": "J44.1",
+          "documentados": [
+            "J18.9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "CIE10",
+          "facturado": "J44.1",
+          "documentados": [
+            "E11.9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "soporte",
+          "cita": "Se practicó electrocardiograma sin que el expediente documente la orden o el informe."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "soporte",
+          "cita": "El procedimiento valoración por ortopedia aparece facturado sin nota del procedimiento, orden ni resultado en el expediente."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "tarifa",
+          "facturado": 144100,
+          "contrato": 199800
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "tarifa",
+          "facturado": 159400,
+          "contrato": 181300
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "tarifa",
+          "facturado": 228200,
+          "contrato": 199800
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "CIE10",
+          "facturado": "S72.001",
+          "documentados": [
+            "N39.0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "tarifa",
+          "facturado": 277900,
+          "contrato": 207200
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "CIE10",
+          "facturado": "G40.9",
+          "documentados": [
+            "A09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "CIE10",
+          "facturado": "S72.001",
+          "documentados": [
+            "N39.0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "soporte",
+          "cita": "El procedimiento tomografía de cráneo simple aparece facturado sin nota del procedimiento, orden ni resultado en el expediente."
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "CIE10",
+          "facturado": "J44.1",
+          "documentados": [
+            "G40.9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 253,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "CIE10",
+          "facturado": "J44.1",
+          "documentados": [
+            "K92.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "soporte",
+          "cita": "Se indica monitoría fetal; al cierre de la historia no se anexa resultado ni autorización."
+        }
+      ]
+    },
+    {
+      "id": 264,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "soporte",
+          "cita": "Se indica electrocardiograma; al cierre de la historia no se anexa resultado ni autorización."
+        }
+      ]
+    },
+    {
+      "id": 273,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "tarifa",
+          "facturado": 235600,
+          "contrato": 199800
+        }
+      ]
+    },
+    {
+      "id": 286,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "CIE10",
+          "facturado": "J18.9",
+          "documentados": [
+            "K92.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 295,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "soporte",
+          "cita": "Se indica ecografía abdominal; al cierre de la historia no se anexa resultado ni autorización."
+        }
+      ]
+    },
+    {
+      "id": 296,
+      "modelo": {
+        "riesgo": "bajo",
+        "causa": "cie10_no_coincide",
+        "confianza": 0.9555555555555556
+      },
+      "decision_final": "revisar",
+      "reglas": [
+        {
+          "regla": "CIE10",
+          "facturado": "S72.001",
+          "documentado_visual": "R07.9"
+        }
+      ]
+    }
+  ],
+  "tokenizacion_corpus_sintetico_qwen25": {
+    "es": {
+      "palabras": 177,
+      "tokens_texto": 278,
+      "tokens_por_palabra": 1.5706214689265536
+    },
+    "en": {
+      "palabras": 160,
+      "tokens_texto": 178,
+      "tokens_por_palabra": 1.1125
+    },
+    "factor_es_en": 1.4117945788103852
+  },
+  "alcance_tokens": "Llamadas válidas utilizadas en las predicciones; pruebas y llamada inicial truncada se reportan por separado. No representa lectura íntegra por LLM: recuperación de secciones salvo dos pruebas iniciales."
+}

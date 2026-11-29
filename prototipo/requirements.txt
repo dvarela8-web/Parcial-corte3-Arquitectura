@@ -1,0 +1,6 @@
+tokenizers==0.23.3
+reportlab>=4.0,<5
+Pillow>=10,<13
+# OCR adicional: ejecutable oficial Tesseract con idioma spa.
+# Piloto: Ollama y qwen2.5:1.5b-instruct-q4_K_M.
+# Diseño productivo pendiente de validación: qwen3:8b y qwen3:32b.

@@ -1,0 +1,2428 @@
+[
+  {
+    "id": 1,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 1812,
+    "tokens_salida": 49
+  },
+  {
+    "id": 2,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 1792,
+    "tokens_salida": 49
+  },
+  {
+    "id": 3,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 63
+  },
+  {
+    "id": 4,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 541,
+    "tokens_salida": 59
+  },
+  {
+    "id": 5,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 558,
+    "tokens_salida": 119
+  },
+  {
+    "id": 6,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 550,
+    "tokens_salida": 59
+  },
+  {
+    "id": 7,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 541,
+    "tokens_salida": 70
+  },
+  {
+    "id": 8,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 566,
+    "tokens_salida": 62
+  },
+  {
+    "id": 9,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 550,
+    "tokens_salida": 49,
+    "causa": "falta_soporte"
+  },
+  {
+    "id": 10,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 562,
+    "tokens_salida": 49
+  },
+  {
+    "id": 11,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 540,
+    "tokens_salida": 107
+  },
+  {
+    "id": 12,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 594,
+    "tokens_salida": 48
+  },
+  {
+    "id": 13,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 575,
+    "tokens_salida": 85,
+    "causa": "tarifa_contrato"
+  },
+  {
+    "id": 14,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 563,
+    "tokens_salida": 49
+  },
+  {
+    "id": 15,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 573,
+    "tokens_salida": 48
+  },
+  {
+    "id": 16,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 554,
+    "tokens_salida": 49
+  },
+  {
+    "id": 17,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 555,
+    "tokens_salida": 160
+  },
+  {
+    "id": 18,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 569,
+    "tokens_salida": 62
+  },
+  {
+    "id": 19,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 569,
+    "tokens_salida": 49
+  },
+  {
+    "id": 20,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 589,
+    "tokens_salida": 52
+  },
+  {
+    "id": 21,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 574,
+    "tokens_salida": 52
+  },
+  {
+    "id": 22,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 546,
+    "tokens_salida": 52,
+    "causa": "tarifa_contrato"
+  },
+  {
+    "id": 23,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 570,
+    "tokens_salida": 52
+  },
+  {
+    "id": 24,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 556,
+    "tokens_salida": 52
+  },
+  {
+    "id": 25,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 545,
+    "tokens_salida": 52
+  },
+  {
+    "id": 26,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 550,
+    "tokens_salida": 52
+  },
+  {
+    "id": 27,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 562,
+    "tokens_salida": 52,
+    "causa": "tarifa_contrato"
+  },
+  {
+    "id": 28,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 572,
+    "tokens_salida": 52
+  },
+  {
+    "id": 29,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 52
+  },
+  {
+    "id": 30,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 576,
+    "tokens_salida": 52
+  },
+  {
+    "id": 31,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 563,
+    "tokens_salida": 52
+  },
+  {
+    "id": 32,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 553,
+    "tokens_salida": 52
+  },
+  {
+    "id": 33,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 572,
+    "tokens_salida": 52
+  },
+  {
+    "id": 34,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 571,
+    "tokens_salida": 52
+  },
+  {
+    "id": 35,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 573,
+    "tokens_salida": 52,
+    "causa": "falta_soporte"
+  },
+  {
+    "id": 36,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 549,
+    "tokens_salida": 52
+  },
+  {
+    "id": 37,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 540,
+    "tokens_salida": 52
+  },
+  {
+    "id": 38,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 544,
+    "tokens_salida": 52
+  },
+  {
+    "id": 39,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 560,
+    "tokens_salida": 52
+  },
+  {
+    "id": 40,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 576,
+    "tokens_salida": 52
+  },
+  {
+    "id": 41,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 564,
+    "tokens_salida": 52
+  },
+  {
+    "id": 42,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 549,
+    "tokens_salida": 52
+  },
+  {
+    "id": 43,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 560,
+    "tokens_salida": 52,
+    "causa": "falta_soporte"
+  },
+  {
+    "id": 44,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 555,
+    "tokens_salida": 52
+  },
+  {
+    "id": 45,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 636,
+    "tokens_salida": 52,
+    "causa": "cie10_no_coincide"
+  },
+  {
+    "id": 46,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 555,
+    "tokens_salida": 52
+  },
+  {
+    "id": 47,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 569,
+    "tokens_salida": 52
+  },
+  {
+    "id": 48,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 550,
+    "tokens_salida": 52
+  },
+  {
+    "id": 49,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 568,
+    "tokens_salida": 52
+  },
+  {
+    "id": 50,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 562,
+    "tokens_salida": 52
+  },
+  {
+    "id": 51,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 550,
+    "tokens_salida": 52
+  },
+  {
+    "id": 52,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 565,
+    "tokens_salida": 52
+  },
+  {
+    "id": 53,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 573,
+    "tokens_salida": 52
+  },
+  {
+    "id": 54,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 559,
+    "tokens_salida": 52
+  },
+  {
+    "id": 55,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 542,
+    "tokens_salida": 52
+  },
+  {
+    "id": 56,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 583,
+    "tokens_salida": 52
+  },
+  {
+    "id": 57,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 569,
+    "tokens_salida": 52
+  },
+  {
+    "id": 58,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 52
+  },
+  {
+    "id": 59,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 549,
+    "tokens_salida": 52
+  },
+  {
+    "id": 60,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 600,
+    "tokens_salida": 52
+  },
+  {
+    "id": 61,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 567,
+    "tokens_salida": 52
+  },
+  {
+    "id": 62,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 531,
+    "tokens_salida": 52
+  },
+  {
+    "id": 63,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 570,
+    "tokens_salida": 52
+  },
+  {
+    "id": 64,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 568,
+    "tokens_salida": 52
+  },
+  {
+    "id": 65,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 556,
+    "tokens_salida": 52
+  },
+  {
+    "id": 66,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 568,
+    "tokens_salida": 52
+  },
+  {
+    "id": 67,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 579,
+    "tokens_salida": 52
+  },
+  {
+    "id": 68,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 568,
+    "tokens_salida": 52
+  },
+  {
+    "id": 69,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 592,
+    "tokens_salida": 52
+  },
+  {
+    "id": 70,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 565,
+    "tokens_salida": 52
+  },
+  {
+    "id": 71,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 580,
+    "tokens_salida": 52
+  },
+  {
+    "id": 72,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 563,
+    "tokens_salida": 52
+  },
+  {
+    "id": 73,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 538,
+    "tokens_salida": 52
+  },
+  {
+    "id": 74,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 577,
+    "tokens_salida": 52
+  },
+  {
+    "id": 75,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 573,
+    "tokens_salida": 52
+  },
+  {
+    "id": 76,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 549,
+    "tokens_salida": 52
+  },
+  {
+    "id": 77,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 541,
+    "tokens_salida": 52
+  },
+  {
+    "id": 78,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 579,
+    "tokens_salida": 52
+  },
+  {
+    "id": 79,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 546,
+    "tokens_salida": 52
+  },
+  {
+    "id": 80,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 562,
+    "tokens_salida": 52
+  },
+  {
+    "id": 81,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 547,
+    "tokens_salida": 52
+  },
+  {
+    "id": 82,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 560,
+    "tokens_salida": 52
+  },
+  {
+    "id": 83,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 585,
+    "tokens_salida": 52
+  },
+  {
+    "id": 84,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 543,
+    "tokens_salida": 52
+  },
+  {
+    "id": 85,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 555,
+    "tokens_salida": 52
+  },
+  {
+    "id": 86,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 571,
+    "tokens_salida": 52
+  },
+  {
+    "id": 87,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 559,
+    "tokens_salida": 52
+  },
+  {
+    "id": 88,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 566,
+    "tokens_salida": 52
+  },
+  {
+    "id": 89,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 569,
+    "tokens_salida": 52
+  },
+  {
+    "id": 90,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 574,
+    "tokens_salida": 52
+  },
+  {
+    "id": 91,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 587,
+    "tokens_salida": 52
+  },
+  {
+    "id": 92,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 52
+  },
+  {
+    "id": 93,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 563,
+    "tokens_salida": 52
+  },
+  {
+    "id": 94,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 577,
+    "tokens_salida": 52
+  },
+  {
+    "id": 95,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 571,
+    "tokens_salida": 52
+  },
+  {
+    "id": 96,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 583,
+    "tokens_salida": 52
+  },
+  {
+    "id": 97,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 541,
+    "tokens_salida": 52
+  },
+  {
+    "id": 98,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 577,
+    "tokens_salida": 52
+  },
+  {
+    "id": 99,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 541,
+    "tokens_salida": 52
+  },
+  {
+    "id": 100,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 585,
+    "tokens_salida": 52
+  },
+  {
+    "id": 101,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 587,
+    "tokens_salida": 52,
+    "causa": "cie10_no_coincide"
+  },
+  {
+    "id": 102,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 586,
+    "tokens_salida": 52
+  },
+  {
+    "id": 103,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 564,
+    "tokens_salida": 52
+  },
+  {
+    "id": 104,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 553,
+    "tokens_salida": 52
+  },
+  {
+    "id": 105,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 553,
+    "tokens_salida": 52
+  },
+  {
+    "id": 106,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 550,
+    "tokens_salida": 52
+  },
+  {
+    "id": 107,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 590,
+    "tokens_salida": 52
+  },
+  {
+    "id": 108,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 575,
+    "tokens_salida": 52
+  },
+  {
+    "id": 109,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 560,
+    "tokens_salida": 52
+  },
+  {
+    "id": 110,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 549,
+    "tokens_salida": 52
+  },
+  {
+    "id": 111,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 605,
+    "tokens_salida": 52
+  },
+  {
+    "id": 112,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 551,
+    "tokens_salida": 52
+  },
+  {
+    "id": 113,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 563,
+    "tokens_salida": 52
+  },
+  {
+    "id": 114,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 538,
+    "tokens_salida": 52
+  },
+  {
+    "id": 115,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 548,
+    "tokens_salida": 52
+  },
+  {
+    "id": 116,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 590,
+    "tokens_salida": 52,
+    "causa": "falta_soporte"
+  },
+  {
+    "id": 117,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 555,
+    "tokens_salida": 52,
+    "causa": "falta_soporte"
+  },
+  {
+    "id": 118,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 563,
+    "tokens_salida": 52
+  },
+  {
+    "id": 119,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 52
+  },
+  {
+    "id": 120,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 597,
+    "tokens_salida": 52
+  },
+  {
+    "id": 121,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 541,
+    "tokens_salida": 52
+  },
+  {
+    "id": 122,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 590,
+    "tokens_salida": 52
+  },
+  {
+    "id": 123,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 583,
+    "tokens_salida": 52,
+    "causa": "tarifa_contrato"
+  },
+  {
+    "id": 124,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 559,
+    "tokens_salida": 52
+  },
+  {
+    "id": 125,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 570,
+    "tokens_salida": 52
+  },
+  {
+    "id": 126,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 561,
+    "tokens_salida": 52
+  },
+  {
+    "id": 127,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 574,
+    "tokens_salida": 52
+  },
+  {
+    "id": 128,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 546,
+    "tokens_salida": 52
+  },
+  {
+    "id": 129,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 566,
+    "tokens_salida": 52
+  },
+  {
+    "id": 130,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 570,
+    "tokens_salida": 52
+  },
+  {
+    "id": 131,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 52
+  },
+  {
+    "id": 132,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 538,
+    "tokens_salida": 52
+  },
+  {
+    "id": 133,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 594,
+    "tokens_salida": 52
+  },
+  {
+    "id": 134,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 539,
+    "tokens_salida": 52
+  },
+  {
+    "id": 135,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 570,
+    "tokens_salida": 52
+  },
+  {
+    "id": 136,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 547,
+    "tokens_salida": 52
+  },
+  {
+    "id": 137,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 554,
+    "tokens_salida": 52
+  },
+  {
+    "id": 138,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 582,
+    "tokens_salida": 52
+  },
+  {
+    "id": 139,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 535,
+    "tokens_salida": 52
+  },
+  {
+    "id": 140,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 576,
+    "tokens_salida": 52
+  },
+  {
+    "id": 141,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 561,
+    "tokens_salida": 52
+  },
+  {
+    "id": 142,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 573,
+    "tokens_salida": 52
+  },
+  {
+    "id": 143,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 538,
+    "tokens_salida": 52
+  },
+  {
+    "id": 144,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 597,
+    "tokens_salida": 52
+  },
+  {
+    "id": 145,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 565,
+    "tokens_salida": 52
+  },
+  {
+    "id": 146,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 582,
+    "tokens_salida": 52
+  },
+  {
+    "id": 147,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 557,
+    "tokens_salida": 52
+  },
+  {
+    "id": 148,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 562,
+    "tokens_salida": 52
+  },
+  {
+    "id": 149,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 565,
+    "tokens_salida": 52
+  },
+  {
+    "id": 150,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 541,
+    "tokens_salida": 52
+  },
+  {
+    "id": 151,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 560,
+    "tokens_salida": 52
+  },
+  {
+    "id": 152,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 583,
+    "tokens_salida": 52
+  },
+  {
+    "id": 153,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 556,
+    "tokens_salida": 52
+  },
+  {
+    "id": 154,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 52
+  },
+  {
+    "id": 155,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 605,
+    "tokens_salida": 52,
+    "causa": "tarifa_contrato"
+  },
+  {
+    "id": 156,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 52
+  },
+  {
+    "id": 157,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 556,
+    "tokens_salida": 52
+  },
+  {
+    "id": 158,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 564,
+    "tokens_salida": 52
+  },
+  {
+    "id": 159,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 547,
+    "tokens_salida": 52
+  },
+  {
+    "id": 160,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 568,
+    "tokens_salida": 52
+  },
+  {
+    "id": 161,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 565,
+    "tokens_salida": 52
+  },
+  {
+    "id": 162,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 577,
+    "tokens_salida": 52
+  },
+  {
+    "id": 163,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 550,
+    "tokens_salida": 52
+  },
+  {
+    "id": 164,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 557,
+    "tokens_salida": 52
+  },
+  {
+    "id": 165,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 573,
+    "tokens_salida": 52
+  },
+  {
+    "id": 166,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 581,
+    "tokens_salida": 52
+  },
+  {
+    "id": 167,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 565,
+    "tokens_salida": 52
+  },
+  {
+    "id": 168,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 592,
+    "tokens_salida": 52
+  },
+  {
+    "id": 169,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 542,
+    "tokens_salida": 52
+  },
+  {
+    "id": 170,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 557,
+    "tokens_salida": 52
+  },
+  {
+    "id": 171,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 554,
+    "tokens_salida": 52,
+    "causa": "tarifa_contrato"
+  },
+  {
+    "id": 172,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 566,
+    "tokens_salida": 52
+  },
+  {
+    "id": 173,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 589,
+    "tokens_salida": 52
+  },
+  {
+    "id": 174,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 541,
+    "tokens_salida": 52
+  },
+  {
+    "id": 175,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 543,
+    "tokens_salida": 52
+  },
+  {
+    "id": 176,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 584,
+    "tokens_salida": 52
+  },
+  {
+    "id": 177,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 597,
+    "tokens_salida": 52
+  },
+  {
+    "id": 178,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 583,
+    "tokens_salida": 52
+  },
+  {
+    "id": 179,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 581,
+    "tokens_salida": 52
+  },
+  {
+    "id": 180,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 595,
+    "tokens_salida": 52
+  },
+  {
+    "id": 181,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 554,
+    "tokens_salida": 52
+  },
+  {
+    "id": 182,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 553,
+    "tokens_salida": 52
+  },
+  {
+    "id": 183,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 549,
+    "tokens_salida": 52
+  },
+  {
+    "id": 184,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 577,
+    "tokens_salida": 52
+  },
+  {
+    "id": 185,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 551,
+    "tokens_salida": 52
+  },
+  {
+    "id": 186,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 584,
+    "tokens_salida": 52
+  },
+  {
+    "id": 187,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 542,
+    "tokens_salida": 52
+  },
+  {
+    "id": 188,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 593,
+    "tokens_salida": 52
+  },
+  {
+    "id": 189,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 558,
+    "tokens_salida": 52
+  },
+  {
+    "id": 190,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 569,
+    "tokens_salida": 52
+  },
+  {
+    "id": 191,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 578,
+    "tokens_salida": 52
+  },
+  {
+    "id": 192,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 586,
+    "tokens_salida": 52
+  },
+  {
+    "id": 193,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 580,
+    "tokens_salida": 52,
+    "causa": "cie10_no_coincide"
+  },
+  {
+    "id": 194,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 535,
+    "tokens_salida": 52
+  },
+  {
+    "id": 195,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 571,
+    "tokens_salida": 52
+  },
+  {
+    "id": 196,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 550,
+    "tokens_salida": 52,
+    "causa": "tarifa_contrato"
+  },
+  {
+    "id": 197,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 570,
+    "tokens_salida": 52
+  },
+  {
+    "id": 198,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 563,
+    "tokens_salida": 52
+  },
+  {
+    "id": 199,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 577,
+    "tokens_salida": 52
+  },
+  {
+    "id": 200,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 550,
+    "tokens_salida": 52
+  },
+  {
+    "id": 201,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 558,
+    "tokens_salida": 52
+  },
+  {
+    "id": 202,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 584,
+    "tokens_salida": 52,
+    "causa": "cie10_no_coincide"
+  },
+  {
+    "id": 203,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 52
+  },
+  {
+    "id": 204,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 566,
+    "tokens_salida": 52
+  },
+  {
+    "id": 205,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 559,
+    "tokens_salida": 52
+  },
+  {
+    "id": 206,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 574,
+    "tokens_salida": 52
+  },
+  {
+    "id": 207,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 577,
+    "tokens_salida": 52
+  },
+  {
+    "id": 208,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 557,
+    "tokens_salida": 52
+  },
+  {
+    "id": 209,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 547,
+    "tokens_salida": 52
+  },
+  {
+    "id": 210,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 585,
+    "tokens_salida": 52
+  },
+  {
+    "id": 211,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 560,
+    "tokens_salida": 52
+  },
+  {
+    "id": 212,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 581,
+    "tokens_salida": 52
+  },
+  {
+    "id": 213,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 535,
+    "tokens_salida": 52
+  },
+  {
+    "id": 214,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 52
+  },
+  {
+    "id": 215,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 590,
+    "tokens_salida": 52,
+    "causa": "cie10_no_coincide"
+  },
+  {
+    "id": 216,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 541,
+    "tokens_salida": 52
+  },
+  {
+    "id": 217,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 564,
+    "tokens_salida": 52,
+    "causa": "falta_soporte"
+  },
+  {
+    "id": 218,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 607,
+    "tokens_salida": 52,
+    "causa": "cie10_no_coincide"
+  },
+  {
+    "id": 219,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 552,
+    "tokens_salida": 52
+  },
+  {
+    "id": 220,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 572,
+    "tokens_salida": 52
+  },
+  {
+    "id": 221,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 582,
+    "tokens_salida": 52
+  },
+  {
+    "id": 222,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 554,
+    "tokens_salida": 52
+  },
+  {
+    "id": 223,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 555,
+    "tokens_salida": 52
+  },
+  {
+    "id": 224,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 590,
+    "tokens_salida": 52
+  },
+  {
+    "id": 225,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 555,
+    "tokens_salida": 52
+  },
+  {
+    "id": 226,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 561,
+    "tokens_salida": 52
+  },
+  {
+    "id": 227,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 540,
+    "tokens_salida": 52
+  },
+  {
+    "id": 228,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 591,
+    "tokens_salida": 52
+  },
+  {
+    "id": 229,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 555,
+    "tokens_salida": 52
+  },
+  {
+    "id": 230,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 561,
+    "tokens_salida": 52
+  },
+  {
+    "id": 231,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 572,
+    "tokens_salida": 52
+  },
+  {
+    "id": 232,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 585,
+    "tokens_salida": 52
+  },
+  {
+    "id": 233,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 558,
+    "tokens_salida": 52
+  },
+  {
+    "id": 234,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 562,
+    "tokens_salida": 52
+  },
+  {
+    "id": 235,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 546,
+    "tokens_salida": 52
+  },
+  {
+    "id": 236,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 573,
+    "tokens_salida": 52
+  },
+  {
+    "id": 237,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 558,
+    "tokens_salida": 52
+  },
+  {
+    "id": 238,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 564,
+    "tokens_salida": 52
+  },
+  {
+    "id": 239,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 572,
+    "tokens_salida": 52
+  },
+  {
+    "id": 240,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 548,
+    "tokens_salida": 52
+  },
+  {
+    "id": 241,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 551,
+    "tokens_salida": 52
+  },
+  {
+    "id": 242,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 551,
+    "tokens_salida": 52
+  },
+  {
+    "id": 243,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 572,
+    "tokens_salida": 52
+  },
+  {
+    "id": 244,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 560,
+    "tokens_salida": 52
+  },
+  {
+    "id": 245,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 587,
+    "tokens_salida": 52
+  },
+  {
+    "id": 246,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 549,
+    "tokens_salida": 52
+  },
+  {
+    "id": 247,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 568,
+    "tokens_salida": 52
+  },
+  {
+    "id": 248,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 595,
+    "tokens_salida": 52
+  },
+  {
+    "id": 249,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 537,
+    "tokens_salida": 52
+  },
+  {
+    "id": 250,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 560,
+    "tokens_salida": 52
+  },
+  {
+    "id": 251,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 576,
+    "tokens_salida": 52
+  },
+  {
+    "id": 252,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 584,
+    "tokens_salida": 52
+  },
+  {
+    "id": 253,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 587,
+    "tokens_salida": 52,
+    "causa": "cie10_no_coincide"
+  },
+  {
+    "id": 254,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 579,
+    "tokens_salida": 52
+  },
+  {
+    "id": 255,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 590,
+    "tokens_salida": 52
+  },
+  {
+    "id": 256,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 580,
+    "tokens_salida": 52
+  },
+  {
+    "id": 257,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 546,
+    "tokens_salida": 52
+  },
+  {
+    "id": 258,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 561,
+    "tokens_salida": 52
+  },
+  {
+    "id": 259,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 564,
+    "tokens_salida": 52
+  },
+  {
+    "id": 260,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 545,
+    "tokens_salida": 52,
+    "causa": "falta_soporte"
+  },
+  {
+    "id": 261,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 576,
+    "tokens_salida": 52
+  },
+  {
+    "id": 262,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 542,
+    "tokens_salida": 52
+  },
+  {
+    "id": 263,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 573,
+    "tokens_salida": 52
+  },
+  {
+    "id": 264,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 594,
+    "tokens_salida": 52,
+    "causa": "falta_soporte"
+  },
+  {
+    "id": 265,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 554,
+    "tokens_salida": 52
+  },
+  {
+    "id": 266,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 563,
+    "tokens_salida": 52
+  },
+  {
+    "id": 267,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 586,
+    "tokens_salida": 52
+  },
+  {
+    "id": 268,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 555,
+    "tokens_salida": 52
+  },
+  {
+    "id": 269,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 586,
+    "tokens_salida": 52
+  },
+  {
+    "id": 270,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 563,
+    "tokens_salida": 52
+  },
+  {
+    "id": 271,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 566,
+    "tokens_salida": 52
+  },
+  {
+    "id": 272,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 592,
+    "tokens_salida": 52
+  },
+  {
+    "id": 273,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 554,
+    "tokens_salida": 52,
+    "causa": "tarifa_contrato"
+  },
+  {
+    "id": 274,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 557,
+    "tokens_salida": 52
+  },
+  {
+    "id": 275,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 555,
+    "tokens_salida": 52
+  },
+  {
+    "id": 276,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 587,
+    "tokens_salida": 52
+  },
+  {
+    "id": 277,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 561,
+    "tokens_salida": 52
+  },
+  {
+    "id": 278,
+    "riesgo": "bajo",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 586,
+    "tokens_salida": 52
+  },
+  {
+    "id": 279,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 566,
+    "tokens_salida": 52
+  },
+  {
+    "id": 280,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 558,
+    "tokens_salida": 52
+  },
+  {
+    "id": 281,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 564,
+    "tokens_salida": 52
+  },
+  {
+    "id": 282,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 576,
+    "tokens_salida": 52
+  },
+  {
+    "id": 283,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 559,
+    "tokens_salida": 52
+  },
+  {
+    "id": 284,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 580,
+    "tokens_salida": 52
+  },
+  {
+    "id": 285,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 585,
+    "tokens_salida": 52
+  },
+  {
+    "id": 286,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 595,
+    "tokens_salida": 52,
+    "causa": "cie10_no_coincide"
+  },
+  {
+    "id": 287,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 609,
+    "tokens_salida": 52
+  },
+  {
+    "id": 288,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 597,
+    "tokens_salida": 52
+  },
+  {
+    "id": 289,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 556,
+    "tokens_salida": 52
+  },
+  {
+    "id": 290,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 541,
+    "tokens_salida": 52
+  },
+  {
+    "id": 291,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 577,
+    "tokens_salida": 52
+  },
+  {
+    "id": 292,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 556,
+    "tokens_salida": 52
+  },
+  {
+    "id": 293,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 564,
+    "tokens_salida": 52
+  },
+  {
+    "id": 294,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 560,
+    "tokens_salida": 52
+  },
+  {
+    "id": 295,
+    "riesgo": "revisar",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 564,
+    "tokens_salida": 52,
+    "causa": "falta_soporte"
+  },
+  {
+    "id": 296,
+    "riesgo": "revisar",
+    "confianza": 0.9,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1 + revisión visual",
+    "tokens_entrada": 604,
+    "tokens_salida": 52,
+    "causa": "cie10_no_coincide"
+  },
+  {
+    "id": 297,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 574,
+    "tokens_salida": 52
+  },
+  {
+    "id": 298,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 572,
+    "tokens_salida": 52
+  },
+  {
+    "id": 299,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 561,
+    "tokens_salida": 52
+  },
+  {
+    "id": 300,
+    "riesgo": "bajo",
+    "confianza": 0.95,
+    "modelo": "qwen2.5:1.5b-instruct-q4_K_M + reglas v1",
+    "tokens_entrada": 559,
+    "tokens_salida": 52
+  }
+]

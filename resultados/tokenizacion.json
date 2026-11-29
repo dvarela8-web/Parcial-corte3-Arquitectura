@@ -1,0 +1,29 @@
+{
+  "modelo": "Qwen/Qwen3-8B",
+  "fecha": "2026-11-28",
+  "corpus": "Cuatro pares sintéticos ES/EN redactados para el ensayo; no son historias de la API",
+  "es": {
+    "palabras": 177,
+    "tokens": 278,
+    "tokens_por_palabra": 1.5706214689265536
+  },
+  "en": {
+    "palabras": 160,
+    "tokens": 178,
+    "tokens_por_palabra": 1.1125
+  },
+  "factor_es_en": 1.4117945788103852,
+  "sha256_tokenizer": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "textos_es": [
+    "La paciente acudió al servicio de urgencias por dolor abdominal y fiebre. El médico registró los antecedentes, realizó la exploración y solicitó pruebas de laboratorio. El auditor debe comprobar que el diagnóstico facturado coincide con la evolución clínica y que los documentos necesarios están completos.",
+    "Durante la hospitalización se administraron los medicamentos prescritos y se verificaron los resultados de los exámenes. La epicrisis resume el tratamiento y las recomendaciones al egreso. Si falta la autorización requerida, se debe solicitar el soporte antes de radicar la factura ante la aseguradora.",
+    "El valor cobrado por el procedimiento se compara con la tarifa pactada en el contrato vigente. La inteligencia artificial identifica inconsistencias y presenta evidencia al auditor humano. No puede inventar un documento ausente, modificar la historia clínica ni aprobar automáticamente una cuenta médica.",
+    "La información de salud requiere confidencialidad, integridad y acceso restringido. Las copias de seguridad deben permanecer cifradas y los accesos se registran para su revisión. Una dificultad de lectura del documento escaneado obliga a revisar la imagen original antes de concluir que falta un soporte."
+  ],
+  "textos_en": [
+    "The patient attended the emergency department with abdominal pain and fever. The physician recorded the medical history, performed the examination and requested laboratory tests. The auditor must check that the billed diagnosis matches the clinical course and that the required documents are complete.",
+    "During hospitalization the prescribed medicines were administered and examination results were checked. The discharge summary describes the treatment and recommendations. If a required authorization is missing, supporting documentation must be requested before submitting the invoice to the insurer.",
+    "The amount charged for the procedure is compared with the rate agreed in the current contract. Artificial intelligence identifies inconsistencies and presents evidence to the human auditor. It cannot invent a missing document, modify the medical record or automatically approve a medical bill.",
+    "Health information requires confidentiality, integrity and restricted access. Backups must remain encrypted and access events are logged for review. Difficulty reading a scanned document requires examining the original image before concluding that supporting documentation is missing."
+  ]
+}

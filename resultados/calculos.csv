@@ -1,0 +1,13 @@
+﻿variable,valor
+r,1.5706214689265536
+palabras_mes,63000000
+small_input,106449152.54237288
+large_input,31484745.762711864
+small_output,1200000
+large_output,450000
+normalized_api_usd,111.06915254237288
+capex_cop,120000000.0
+opex_cop,6000000.0
+coste_mensual_amortizado_cop,9333333.333333334
+ahorro_base_cop,81000000.0
+ahorro_pesimista_cop,40500000.0

@@ -1,0 +1,22 @@
+{
+  "metodo": "Lectura visual asistida de recortes de las imágenes originales; no se consultaron etiquetas del evaluador.",
+  "region": [40, 780, 1270, 1090],
+  "historias": {
+    "21": {"codigo_documentado": "R07.9", "soporte_completo": true},
+    "49": {"codigo_documentado": "I10", "soporte_completo": true},
+    "69": {"codigo_documentado": "S72.001", "soporte_completo": true},
+    "91": {"codigo_documentado": "S72.001", "soporte_completo": true},
+    "102": {"codigo_documentado": "S72.001", "soporte_completo": true},
+    "142": {"codigo_documentado": "R07.9", "soporte_completo": true},
+    "144": {"codigo_documentado": "J18.9", "soporte_completo": true},
+    "146": {"codigo_documentado": "S72.001", "soporte_completo": true},
+    "158": {"codigo_documentado": "A09", "soporte_completo": true},
+    "177": {"codigo_documentado": "J18.9", "soporte_completo": true},
+    "186": {"codigo_documentado": "R07.9", "soporte_completo": true},
+    "192": {"codigo_documentado": "I10", "soporte_completo": true},
+    "247": {"codigo_documentado": "I10", "soporte_completo": true},
+    "269": {"codigo_documentado": "I10", "soporte_completo": true},
+    "278": {"codigo_documentado": "S72.001", "soporte_completo": true},
+    "296": {"codigo_documentado": "R07.9", "soporte_completo": true}
+  }
+}
